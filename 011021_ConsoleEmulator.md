@@ -8,7 +8,7 @@ ___
 ### あらまし
 
   
-　[FAQ](https://github.com/jay-kumogata/Nostalgia/wiki/011021_FaqOnEmulator)に記述したことを，まとめました．
+　[FAQ](https://github.com/jay-kumogata/InfoNES/wiki/011021_FaqOnEmulator)に記述したことを，まとめました．
 
 ### 1 はじめに
 
