@@ -55,11 +55,21 @@ _(2021-10-24) 上記の記載は，途中と思われます．_
 
 NPD-20JWLというのは、日立製のPDAらしいです。最近、安く売っているらしく、話題になっています。NPD-20JWLでも、InfoNESが動いたという情報とスクリーンショットを紹介です。
 
-NPD-20JWLでInfoNESが動いた情報
-
-スクリーンショット
+- NPD-20JWLでInfoNESが動いた情報
+- スクリーンショット
 
 _(2021-10-25) 当該情報は，削除されている模様です．_
+
+### 2004-04-15
+
+Pocket LOOXというのは、富士通製のPocketPC 2003マシンらしいです。
+
+- [PDAで何時でも何処でも懐かしのファミコン](http://www.wince.ne.jp/snap/ceSnapView.asp?PID=1560)
+- スクリーンショット
+
+ <img src="http://www.wince.ne.jp/review/katsuo/shindo/scene/loox/01.jpg" width="320px">
+
+「WindowsCE FAN」より引用
 
 ### 2005-07-03
 
