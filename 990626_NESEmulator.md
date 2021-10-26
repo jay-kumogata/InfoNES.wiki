@@ -49,6 +49,32 @@ _(2021-10-24) 上記の記載は，途中と思われます．_
 
 そんなことを，海沿いの高速列車に乗りながら，ふと考えました．海沿いの高速列車は，ビル群が聳え立つ「携帯の谷」に続きます．本当に久しぶりな気がします．ここは時間が止まっているようです．
 
+### 2004-05-01
+
+v0.93Jの更新状況です。
+
+- (1) PocketPC2003に正式対応
+  - いままでは、PocketPC2002用がPocketPC2003でも動くということでしたが、今回は正式にPocketPC2003に対応しました。
+- (2) 十字キー設定に対応
+  - 十字キーの設定がうまくいかないという不具合を修正しました。
+- (3) サンプリングレート11025Hzに対応
+  - 携帯電話のような非力なハードウェアに移植することを考えて、サンプリングレート11025Hzに対応しました。
+- (4) その他
+  - マッパサポート（#61,#200,#201,#202）しました。
+
+### 2004-05-06
+
+Revisions in v0.93E are
+
+- (1) Offically supports PocketPC2003
+  - Before v0.91E, it is only for PocketPC2002, but it works well on PocketPC2002. In this release, it offically supports PocketPC2003.
+- (2) Fixed key configuration
+  - The bug of key configuration of arrow keys has been fixed.
+- (3) Supports sampling rate 11025Hz
+  - Regarding a porting to low-spec hardware, like cellular phone, it supports sampling rate 11025Hz.
+- (4) Misc
+  - Mapper #61,#200,#201,#202 are added.
+
 ### 2005-07-03
 
 何日か前のコメントにもありましたが，Mapper #4等で，画面下部の点数表示が正しく表示されないバグがあります．InfoNES v0.95Jをリリースしてから，少し解析してみました．まだ，よく分かってないので，中間報告です．
