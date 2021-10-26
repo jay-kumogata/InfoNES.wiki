@@ -52,7 +52,6 @@ _(2021-10-24) 上記の記載は，途中と思われます．_
 ### 2004-05-01
 
 v0.93Jの更新状況です。
-
 - (1) PocketPC2003に正式対応
   - いままでは、PocketPC2002用がPocketPC2003でも動くということでしたが、今回は正式にPocketPC2003に対応しました。
 - (2) 十字キー設定に対応
@@ -65,7 +64,6 @@ v0.93Jの更新状況です。
 ### 2004-05-06
 
 Revisions in v0.93E are
-
 - (1) Offically supports PocketPC2003
   - Before v0.91E, it is only for PocketPC2002, but it works well on PocketPC2002. In this release, it offically supports PocketPC2003.
 - (2) Fixed key configuration
@@ -74,6 +72,24 @@ Revisions in v0.93E are
   - Regarding a porting to low-spec hardware, like cellular phone, it supports sampling rate 11025Hz.
 - (4) Misc
   - Mapper #61,#200,#201,#202 are added.
+
+### 2004-05-23
+
+はじめてLinuxディストリビューションに含まれた日
+
+Linux版の開発を時系列(*)におさらいしておきましょう。
+
+2001年夏頃、InfoNESをLinuxに移植しようという話が盛り上がりました。きっかけは、はーめるん氏が、PS2/Linuxを宣伝し始めたことでした。まず、InfoNESをPS2/Linuxに移植しようという話が、掲示板で盛り上がり、PS2/Linuxの発売に先立って、事前にx86/Linuxへ移植しておこうという話になりました。
+
+x86/Linuxへの移植は、簡単でした。GTK+でGUIを、OSSでサウンドを実装するだけでした。たしか、InfoNES v0.76Jを、2001年秋頃にリリースしたように記憶しています。Linux版として、開発をすすめたということなかったのですが、Windows版、WinCE版とソースを共用化していたので、InfoNESコア（Windows版、WinCE版）が進化すると、同時にLinux版も進化していきました。2002年冬頃には、Linux用のファミコンエミュとしては、マッパサポート数が多く、それなりに使われるようになっていました。
+
+2003年夏頃、InfoNESがディストリビューションに含まれることになりました。gentooというディストリビューションでした。「あなたのソフトを、うちのディストリビューションに含めます」みたいな連絡はありませんでした。作者には、いちいち許可を求めたりはしないみたいです。Linuxのディストリビューションというのは、結構いい加減なものなのだと、少し不思議な気持ちになりました。
+
+5月なのに肌寒く、北朝鮮な昼下がりに、そんなことを少し思い出してみたりしています。
+
+(*)ブロッグとは、すなわち時系列なものなのですが．
+
+_(2021-10-26) この時期，北朝鮮に拉致された日本人が数名戻ってきて，北朝鮮の話題で持ちきりになっていました．_
 
 ### 2005-07-03
 
