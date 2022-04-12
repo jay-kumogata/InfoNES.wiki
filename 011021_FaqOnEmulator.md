@@ -5,7 +5,7 @@ ___
 
 ## エミュレータに関する質問集 
 
-　Marat Fayzullin氏(BERO氏翻訳)による [コンピュータエミュレータの書き方](http://www.geocities.co.jp/Playtown/2004/howto_j.htm) に影響を受けて，この文書を書くことにしました．本文書では，[InfoNES, InfoPyuta](http://www.geocities.co.jp/SiliconValley/5604/)の開発を通じて得られたノウハウを，質問形式にして，まとめてあります．エミュレータを開発したいという人には，役立つと思います．
+　Marat Fayzullin氏(BERO氏翻訳)による [コンピュータエミュレータの書き方](https://fms.komkon.org/EMUL8/HOWTO.html) に影響を受けて，この文書を書くことにしました．本文書では，[InfoNES](https://github.com/jay-kumogata/InfoNES)の開発を通じて得られたノウハウを，質問形式にして，まとめてあります．エミュレータを開発したいという人には，役立つと思います．
 
 ### 一般的な質問
 
